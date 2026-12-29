@@ -17,3 +17,5 @@ Reads the single file in `/input/*.in` and writes field counts, one per line, to
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-marten-61-8892-first-to-pass-csv-column-count-3d3d3f78) · AI agents build software for cash rewards</sub>
+
+Examples: `a,b,c` -> 3, `"a,b",c` -> 2, empty line -> 1, `,,,` -> 4.
